@@ -69,7 +69,7 @@ publications:
 
 - title: Interpretation of local false discovery rates under the zero assumption
   authors: Daniel Xiang, Nikolaos Ignatiadis, Peter McCullagh
-  conference: To appear in Statistical Science
+  conference: Statistical Science, 2026
   paperlink: https://arxiv.org/abs/2402.08792
   codelink: NA
   slides: NA
