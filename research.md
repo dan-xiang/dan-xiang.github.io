@@ -4,6 +4,20 @@ title: Publications
 slug: /research
 publications:
 
+- title: Controlling the bFDR in a two-groups model with an unknown symmetric null
+  authors: Daniel Xiang, Asaf Weinstein
+  conference: Available on arxiv
+  paperlink: https://arxiv.org/abs/2612.00481
+  codelink: NA
+  slides: NA
+
+- title: A minimally adaptive Support Line procedure
+  authors: Sarah Mostow, Nikolaos Ignatiadis, Daniel Xiang
+  conference: Available on arxiv
+  paperlink: https://arxiv.org/abs/2611.37773
+  codelink: NA
+  slides: NA
+
 - title: Hierarchical Bayesian estimation of covariance matrices
   authors: Daniel Yekutieli, Daniel Xiang, Jonas Wallin, Malgorzata Bogdan
   conference: Available on arxiv
